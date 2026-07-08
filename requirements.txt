@@ -1,0 +1,8 @@
+requests==2.31.0
+dnspython==2.6.1
+whois==0.9.7
+beautifulsoup4==4.12.2
+groq==0.4.1
+rich==13.7.0
+reportlab==4.0.9
+python-nmap==0.7.1
